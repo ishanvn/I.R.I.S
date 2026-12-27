@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.14'",
@@ -1373,10 +1373,13 @@ dependencies = [
     { name = "openai" },
     { name = "openwakeword" },
     { name = "playwright" },
+    { name = "psutil" },
     { name = "pydantic" },
+    { name = "pyperclip" },
     { name = "requests" },
     { name = "sentence-transformers" },
     { name = "sounddevice" },
+    { name = "websockets" },
 ]
 
 [package.optional-dependencies]
@@ -1400,11 +1403,14 @@ requires-dist = [
     { name = "openai", specifier = ">=1.0.0" },
     { name = "openwakeword", specifier = ">=0.4.0" },
     { name = "playwright", specifier = ">=1.64.1" },
+    { name = "psutil", specifier = ">=5.9.0" },
     { name = "pydantic", specifier = ">=2.0.0" },
+    { name = "pyperclip", specifier = ">=1.8.2" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0.0" },
     { name = "requests", specifier = ">=2.31.0" },
     { name = "sentence-transformers", specifier = ">=2.2.0" },
     { name = "sounddevice", specifier = ">=0.5.5" },
+    { name = "websockets", specifier = ">=12.0" },
 ]
 provides-extras = ["dev"]
 

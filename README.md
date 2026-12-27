@@ -241,8 +241,6 @@ Benchmarked on Windows 11 across 4 operational tasks:
 | **4** | Open Chrome & go to Gmail | `BrowserOperatorTool` | Opened `https://mail.google.com` | 3.44s | 3.46s | **PASS** |
 | **ALL** | **4-Task Full Pipeline** | **100% Valid JSON** | **Zero crashes, zero refusals** | **Avg: 5.02s** | **21.65s** | **PASS** |
 
-*Verified benchmark receipts saved in [`benchmark_results.json`](benchmark_results.json).*
-
 ---
 
 ## 🔒 Security & Privacy Architecture
